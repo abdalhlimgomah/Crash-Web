@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crash and 1BODa_Crash</title>
+<meta name="claude:search" content="A landing page for two apps, the plane game Crash and its companion 1BODa_Crash. An animated sky shows a yellow plane flying over mountains until it explodes. Arabic and English, day and night.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<script src="js/favicon.js" defer></script>
+</head><body>
+<nav><b dir="ltr">Crash</b><div><button id="lang" dir="ltr"><i>AR</i> <i>EN</i></button> <button id="snd" aria-label="Sound">🔇</button> <button id="theme" aria-label="Day / night">🌙</button></div></nav>
+<header class="hero"><canvas id="c" aria-label="Plane flying over mountains"></canvas>
+<div class="copy"><h1 id="h"></h1><p data-t="sub"></p><a class="btn go" href="#apps" data-t="get"></a></div>
+<div id="mult" class="x">1.00x</div><div id="play"><button id="jump"></button><p id="score" role="status"></p></div></header>
+<div class="tapes"><div class="tape"><div id="tape"></div></div>
+<div class="tape b" aria-hidden="true"><div id="tape2"></div></div>
+</div>
+<main class="apps" id="apps"><h2 data-t="two"></h2>
+<article class="app"><a href="crash.html"><img class="appicon" src="images/icon-crash.png" alt="crash"></a><h3>Crash</h3><p data-t="d1"></p><a class="btn go" href="crash.html">Android</a><a class="btn" href="crash.html">iPhone</a></article>
+<article class="app"><a href="boda.html"><img class="appicon" src="images/icon-boda.png" alt="boda"></a><h3>1BODa_Crash</h3><p data-t="d2"></p><a class="btn go" href="boda.html">Android</a><a class="btn" href="boda.html">iPhone</a></article></main>
+<footer data-t="foot"></footer><div id="toast" role="status"></div>
+<script src="js/script.js"></script><script src="js/mobile.js"></script>
+</body></html>
